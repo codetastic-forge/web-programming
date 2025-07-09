@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <title>My First Page</title>
+    <script type="text/javascript">
+      window.onload = function() {
+      const noWhitespace = document.getElementById("noWhitespace").innerHTML;
+      console.log(noWhitespace);
+      // "Dogs are silly."
+
+      const whitespace = document.getElementById("whitespace").innerHTML;
+      console.log(whitespace);
+      // "Dogs
+      //    are
+      //        silly."
+      }
+    </script>
+  </head>
+  <body>
+    <h1>Welcome to my first page!</h1>
+    <p>I am learning <strong>HTML, CSS, and JavaScript!</strong> I want to become a <a href="https://roadmap.sh/backend">server-side developer!</a></p>
+    <p>My favorite website to learn web development is <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development">MDN Web Docs.</a></p>
+    <p>I enjoy playing and watching <strong>football</strong>, my favorite league is the <a href="https://www.premierleague.com/">English Premier League!</a></p>
+    <img 
+      src="https://hacks.mozilla.org/wp-content/uploads/2020/10/mdn-web-docs-vector-logo.png"
+      alt="MDN Web Docs Main Logo"
+      width="500"
+      height="300"
+    />
+    <img
+      src="data:image/png;base64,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"
+      alt="Premier League Main Logo"
+      width="500"
+      height="300"
+    />
+
+    <h2>Whitespace</h2>
+    <p id="noWhitespace">Dogs are silly</p>
+    <p id="whitespace">Dogs
+      are
+          silly.
+    </p>
+
+    <h2>Character References</h2>
+
+    <h3>Without Character References</h3>
+    <p>In HTML, you define a paragraph using the <p> element.</p>
+    
+    <h3>With Character References</h3>
+    <p>In HTML, you define a paragraph using the &lt;p&gt; element.</p>
+
+    <h3>HTML Comments</h3>
+    <p>This is not wrapped in an HTML comment</p>
+    <!--This is an HTML comment!-->
+  </body>
+</html>
