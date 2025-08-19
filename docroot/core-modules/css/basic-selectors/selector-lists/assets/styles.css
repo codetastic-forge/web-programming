@@ -5,10 +5,6 @@ span {
   background-color: yellow;
 }
 
-strong {
-  color: rebeccapurple;
-}
-
-em {
+strong, em {
   color: rebeccapurple;
 }
