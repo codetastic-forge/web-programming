@@ -1,0 +1,10 @@
+body {
+  font-family: sans-serif;
+}
+
+h2 + p {
+  font-weight: bold;
+  background-color: #333333;
+  color: white;
+  padding: 0.5em;
+}
