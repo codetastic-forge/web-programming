@@ -11,7 +11,6 @@ myImage.addEventListener("click", () => {
   }
 });
 
-
 // Personalized welcome message code
 
 let myButton = document.querySelector('button');
