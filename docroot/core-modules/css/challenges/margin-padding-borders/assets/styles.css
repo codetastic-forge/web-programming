@@ -1,0 +1,12 @@
+.container {
+  border: 5px solid blue;
+  margin: 20px;
+}
+
+.box {
+  border: 5px solid rebeccapurple;
+  background-color: lightgray;
+  height: 100px;
+  margin: 40px;
+  padding: 40px;
+}

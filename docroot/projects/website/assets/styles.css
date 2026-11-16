@@ -1,0 +1,70 @@
+html {
+    font-family: "Shadows Into Light", cursive;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0 auto;
+    padding: 0;
+    width: 95%;
+}
+
+
+/* Header Layout */
+
+.profile {
+    display: inline-flex;
+}
+
+.profile > a {
+    padding-right: 0.5rem;
+}
+
+.navigation > ul {
+    display: flex;
+    list-style: none;
+    justify-content: right;
+}
+
+.navigation > ul > li a:any-link {
+    text-decoration: none;
+    color: inherit;
+    padding-left: 0.5rem;
+    
+}
+
+.heading {
+    text-align: center;
+    justify-content: center;
+}
+
+/* Main Layout */
+
+main {
+    display: flex;
+    width: auto;
+}
+
+main > aside {
+    width: 25%;
+}
+
+main > section {
+    width: 50%;
+}
+
+/* Footer Layout */
+
+footer > section {
+    display: inline-flex;
+    justify-content: center;
+}
+
+footer > section > div {
+    width: 25%;
+}
+
+footer > p {
+    text-align: center;
+}

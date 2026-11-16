@@ -1,0 +1,43 @@
+html {
+  background-color: white;
+}
+
+body {
+  background-color: #efefef;
+  font: 1.2em / 1.5 system-ui;
+  padding: 20px;
+  margin: 0 auto;
+  width: 500px;
+}
+
+h1 {
+  font-size: 2.0rem;
+  color: darkslategray;
+  border-bottom: 10px dotted purple;
+}
+
+body  h2 {
+  font-style: italic;
+  font-size: 1.5rem;
+}
+
+a {
+  color: green;
+}
+
+a:hover {
+  color: darkgreen;
+  text-decoration: none;
+}
+
+.job-title {
+  color: darkslategray;
+  font-weight: bold;
+}
+
+ul.contact {
+  background-color: white;
+  border: 5px solid purple;
+  border-radius: 20px;
+  padding: 30px;
+}
