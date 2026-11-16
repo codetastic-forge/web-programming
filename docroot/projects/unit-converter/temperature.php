@@ -114,7 +114,7 @@
                         'kelvin' => 'K',
                     ];
 
-                    foreach ($length_metric_table[$convert_from] as $desired_metric => $conversion_factor) {
+                    foreach ($temperature_conversion_table[$convert_from] as $desired_metric => $conversion_factor) {
                         if ($desired_metric === $convert_to) {
                             $result = $value * $conversion_factor;
                             echo "<div class=\"container\">";
