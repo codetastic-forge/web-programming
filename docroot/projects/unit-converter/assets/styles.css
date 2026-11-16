@@ -1,0 +1,66 @@
+html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0 auto;
+    padding: 0;
+    width: 95%;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    padding-left: 0.5rem;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+}
+
+.nav-items {
+    list-style: none;
+    display: inline-flex;
+    padding-right: 40px;
+}
+
+.nav-items > li a:any-link {
+    text-decoration: none;
+    color: inherit;
+    padding-left: 0.5rem;
+}
+
+.unit-converter {
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border: 2px solid grey;
+    margin: auto;
+    width: 23%;
+}
+
+.btn-reset {
+    margin-top: 0.5rem;
+}
+
+.dropdown-convert-from {
+    margin-top: 0.5rem;
+}
+
+.dropdown-convert-to {
+    margin-top: 0.5rem;
+}
+
+.btn-group {
+    margin-top: 0.5rem;
+}

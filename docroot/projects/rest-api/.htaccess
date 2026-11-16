@@ -1,0 +1,21 @@
+Options -Indexes -MultiViews
+
+
+RewriteEngine On
+
+# GET /projects/rest-api/blogs/{id} -> Pull specific blog post based on ID
+RewriteCond %{REQUEST_METHOD} GET
+RewriteRule ^blogs/([0-9]+)/?$ index.php?id=$1 [L,QSA]
+RewriteRule ^blogs/?$ index.php [L,QSA]
+
+# POST /projects/rest-api/blogs -> Create new blogs
+RewriteCond %{REQUEST_METHOD} POST
+RewriteRule ^blogs/?$ index.php [L,QSA]
+
+# PUT /projects/rest-api/blogs -> Edit blogs
+RewriteCond %{REQUEST_METHOD} PUT
+RewriteRule ^blogs/?$ index.php [L,QSA]
+
+# DELETE /projects/rest-api/blogs -> Delete blogs
+RewriteCond %{REQUEST_METHOD} DELETE
+RewriteRule ^blogs/?$ index.php [L,QSA]
