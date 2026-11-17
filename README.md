@@ -7,7 +7,7 @@ A collection of projects I've developed and core modules I've made to practice, 
 1. Content Mangement System
 
     A custom made content management system that allows users to manage content.
-    This was made without any frameworks.
+    Built from scratch using custom code.
 
     Technologies: HTML, CSS, JS, PHP, MySQL
     Description: 
@@ -17,12 +17,14 @@ A collection of projects I've developed and core modules I've made to practice, 
         Content Management
         Media Management
 
+[View Source](./docroot/projects/content-management-system)
+
+
 2. REST API
 
-    A custom-coded API that exposes blog data through HTTP endpoints, allowing clients to retrieve and display blog content in JSON format.
+    A custom-coded API that exposes blog data through HTTP endpoints, allowing clients to retrieve and display blog content in JSON format. Built from scratch using custom code.
 
     Technologies: JSON, PHP, MySQL
-    Description: To view and manage blog content through the console or browser.
     Key Features:
         Retrieve blog posts through API endpoints
         View blog data directly in the browser
@@ -30,4 +32,26 @@ A collection of projects I've developed and core modules I've made to practice, 
         Structured JSON responses
         Custom-built RESTful endpoints
 
+[View Source](./docroot/projects/rest-api)
+
+
+3. Unit Converter
+
+    A custom form made for unit conversion between length, weight, temperature
+
+    Technologies: HTML, CSS, PHP
+    Key Features:
+        Convert between different units of measurement
+        Support multiple measurement categories
+        Process user input using PHP
+        Display converted results directly on the webpage
+
+[View Source](./docroot/projects/unit-converter)
+
+
+Work in Progress
+
+    blog management system
+    personal blog
+    personal website
         
