@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width">
     <link rel="stylesheet" href="assets/styles.css"/>
-    <title>My test page</title>
+    <title>Admin Login</title>
   </head>
   <body>
     <div class="login-form">
