@@ -51,7 +51,6 @@ A collection of projects I've developed and core modules I've made to practice, 
 
 Work in Progress
 
-    blog management system
-    personal blog
+    personal blog (Made create blog logic)
     personal website
         
